@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Death Date App</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { width: 100%; height: 100%; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif; background-color: #080808; color: #f0f0f0; line-height: 1.6; font-size: 16px; }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        .header { text-align: center; margin-bottom: 50px; padding-bottom: 30px; border-bottom: 1px solid #222; }
+        .header h1 { font-family: Georgia, serif; font-size: 2.5rem; color: #c8a951; margin-bottom: 10px; font-weight: 400; }
+        .header p { color: #888; font-size: 14px; margin-top: 10px; }
+        section { margin-bottom: 50px; }
+        h2 { font-size: 1.4rem; color: #c8a951; margin-bottom: 15px; margin-top: 30px; font-weight: 600; }
+        h3 { font-size: 1.1rem; color: #ccc; margin-bottom: 12px; margin-top: 20px; font-weight: 600; }
+        p { margin-bottom: 15px; color: #f0f0f0; }
+        ul, ol { margin-left: 20px; margin-bottom: 15px; }
+        li { margin-bottom: 10px; color: #f0f0f0; }
+        .highlight { background-color: rgba(200,169,81,0.08); padding: 20px; border-left: 3px solid #c8a951; margin: 20px 0; border-radius: 4px; }
+        a { color: #c8a951; text-decoration: none; }
+        .footer { margin-top: 60px; padding-top: 30px; border-top: 1px solid #222; text-align: center; color: #555; font-size: 13px; }
+        .toc { background-color: #111; padding: 25px; border-radius: 4px; margin: 30px 0; border: 1px solid #222; }
+        .toc h3 { color: #c8a951; margin-top: 0; }
+        .toc ul { list-style: none; margin-left: 0; }
+        code { background-color: #111; padding: 2px 6px; border-radius: 3px; font-size: 14px; color: #c8a951; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Privacy Policy</h1>
+        <p>Death Date — Life Expectancy App</p>
+        <p>Last Updated: April 2026</p>
+    </div>
+    <div class="toc">
+        <h3>Quick Navigation</h3>
+        <ul>
+            <li><a href="#introduction">1. Introduction</a></li>
+            <li><a href="#data-we-collect">2. Data We Collect</a></li>
+            <li><a href="#how-we-use">3. How We Use Your Data</a></li>
+            <li><a href="#data-storage">4. Data Storage &amp; Security</a></li>
+            <li><a href="#health-data">5. Health Data</a></li>
+            <li><a href="#third-party">6. Third-Party Services</a></li>
+            <li><a href="#your-rights">7. Your Rights (GDPR / CCPA)</a></li>
+            <li><a href="#children">8. Children &amp; Age</a></li>
+            <li><a href="#international">9. International Transfers</a></li>
+            <li><a href="#contact">10. Contact Us</a></li>
+            <li><a href="#changes">11. Changes to This Policy</a></li>
+        </ul>
+    </div>
+    <div class="content">
+        <section id="introduction">
+            <h2>1. Introduction</h2>
+            <p>Welcome to <strong>Death Date — Life Expectancy App</strong>, developed by <strong>Timothee Augierdemoussac</strong>. This Privacy Policy explains how we collect, use, and protect your information.</p>
+            <div class="highlight"><p><strong>Key Point:</strong> Most of your data never leaves your device. We do not sell your data to advertisers or third parties.</p></div>
+        </section>
+        <section id="data-we-collect">
+            <h2>2. Data We Collect</h2>
+            <h3>A. Health &amp; Lifestyle Data</h3>
+            <ul>
+                <li><strong>Basic:</strong> Name, age, biological sex</li>
+                <li><strong>Lifestyle:</strong> Smoking, alcohol, exercise, sleep, diet, stress</li>
+                <li><strong>Physical:</strong> Height, weight (BMI), water intake</li>
+                <li><strong>Social:</strong> Social connection level, work stress</li>
+                <li><strong>Advanced (Premium):</strong> Blood pressure, cholesterol, blood sugar, heart rate, family history, chronic conditions</li>
+            </ul>
+            <h3>B. Account &amp; Authentication Data</h3>
+            <ul>
+                <li><strong>Email:</strong> Optional — only if you enable cloud sync</li>
+                <li><strong>Cloud Backup:</strong> Profile snapshot in Firebase Firestore (if sync enabled)</li>
+            </ul>
+            <h3>C. AI Coaching Data</h3>
+            <ul>
+                <li>VITA coach conversations stored locally; synced to Firebase if cloud backup is on</li>
+                <li>Daily check-in data, journal entries</li>
+            </ul>
+        </section>
+        <section id="how-we-use">
+            <h2>3. How We Use Your Data</h2>
+            <ul>
+                <li>Calculate your estimated life expectancy and death date</li>
+                <li>Personalize health recommendations and action plans</li>
+                <li>Power VITA AI Coach (anonymized context sent to Anthropic Claude API)</li>
+                <li>Cloud synchronization across devices (if enabled)</li>
+                <li>Push notifications for reminders and achievements</li>
+                <li>Manage Premium/Pro subscription via RevenueCat</li>
+            </ul>
+            <h3>We do NOT use your data for:</h3>
+            <ul>
+                <li>Selling to advertisers or data brokers</li>
+                <li>Targeted advertising based on health data</li>
+                <li>Insurance, employment, or discriminatory purposes</li>
+            </ul>
+        </section>
+        <section id="data-storage">
+            <h2>4. Data Storage &amp; Security</h2>
+            <p><strong>Local (default):</strong> All health data stored on your device via AsyncStorage. Nothing leaves your phone unless you enable cloud sync.</p>
+            <p><strong>Cloud (optional):</strong> Encrypted storage in Google Firebase Firestore. You can delete your account and data at any time.</p>
+            <ul>
+                <li>Data in transit uses HTTPS/TLS encryption</li>
+                <li>Firebase handles secure authentication — we never store passwords</li>
+                <li>Local data deleted on app uninstall; cloud data deleted on account deletion</li>
+            </ul>
+        </section>
+        <section id="health-data">
+            <h2>5. Health Data Privacy</h2>
+            <div class="highlight"><p><strong>IMPORTANT:</strong> Health data is treated as sensitive personal information under GDPR, CCPA, and health privacy regulations.</p></div>
+            <ul>
+                <li>Never shared with insurance companies, employers, or government agencies</li>
+                <li>Never used for marketing or behavioral targeting</li>
+                <li>Never sold to third parties</li>
+                <li>AI coach uses only anonymized health summaries — not raw data</li>
+            </ul>
+            <p><strong>Medical Disclaimer:</strong> This app provides <strong>educational estimates only</strong>. It is not a medical device or diagnosis tool. Always consult a licensed healthcare provider for medical decisions.</p>
+        </section>
+        <section id="third-party">
+            <h2>6. Third-Party Services</h2>
+            <h3>Google Firebase</h3>
+            <p>User authentication and cloud backup. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></p>
+            <h3>Anthropic (Claude API)</h3>
+            <p>VITA AI coach. Anonymized health summaries only. <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic Privacy Policy</a></p>
+            <h3>RevenueCat</h3>
+            <p>Premium subscription management. <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></p>
+            <h3>Expo</h3>
+            <p>App delivery, push notifications, crash reports (anonymized). <a href="https://expo.io/privacy" target="_blank">Expo Privacy Policy</a></p>
+            <h3>Affiliate Partners (AG1, Calm, WHOOP, etc.)</h3>
+            <p>Optional health product recommendations. Only referral clicks shared — no health data.</p>
+        </section>
+        <section id="your-rights">
+            <h2>7. Your Rights</h2>
+            <h3>GDPR (EU Users)</h3>
+            <ul><li>Right to Access, Rectification, Erasure, Portability, and to Object</li></ul>
+            <h3>CCPA (California Users)</h3>
+            <ul><li>Right to Know, Delete, Opt-Out, and Non-Discrimination</li></ul>
+            <h3>In-App Controls</h3>
+            <ul>
+                <li>Settings → Account → Disconnect Cloud Backup</li>
+                <li>Settings → Account → Permanently Delete All Data</li>
+                <li>Settings → Notifications → Toggle on/off</li>
+            </ul>
+            <p>To exercise your rights: <code>privacy@deathdateapp.com</code> — We respond within 30 days.</p>
+        </section>
+        <section id="children">
+            <h2>8. Children &amp; Age Requirements</h2>
+            <p>The App is intended for users <strong>13 years of age and older</strong>. We do not knowingly collect data from children under 13. Contact <code>privacy@deathdateapp.com</code> if you believe a child under 13 has used the App.</p>
+        </section>
+        <section id="international">
+            <h2>9. International Data Transfers</h2>
+            <p>The App is operated from the United States. For EU users, transfers are made under appropriate safeguards including Standard Contractual Clauses where required by GDPR.</p>
+        </section>
+        <section id="contact">
+            <h2>10. Contact Us</h2>
+            <p><strong>Email:</strong> <a href="mailto:privacy@deathdateapp.com">privacy@deathdateapp.com</a><br>
+            <strong>App:</strong> Death Date — Life Expectancy App<br>
+            <strong>Developer:</strong> Timothee Augierdemoussac</p>
+        </section>
+        <section id="changes">
+            <h2>11. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time. Material changes will be notified via in-app notification and by updating the "Last Updated" date above.</p>
+            <p><strong>Last Updated: April 2026</strong></p>
+        </section>
+    </div>
+    <div class="footer">
+        <p>Death Date — Life Expectancy App | Privacy Policy | © 2026 | All Rights Reserved</p>
+        <p>Questions? Contact privacy@deathdateapp.com</p>
+    </div>
+</div>
+</body>
+</html>
